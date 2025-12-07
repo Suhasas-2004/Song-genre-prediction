@@ -1,0 +1,8 @@
+streamlit
+scikit-learn
+librosa
+numpy
+pandas
+soundfile
+huggingface_hub
+joblib
